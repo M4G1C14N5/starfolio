@@ -4,13 +4,14 @@
     "href": "https://fae.camuedlabs.org/",
     "dates": "Jul 2024 - Present",
     "active": true,
-    "description": "Python ETL (pandas, pyarrow) from FBref to Google Cloud Storage (Parquet) and BigQuery across 7 seasons (2017-2024) of Europe's Big 5 leagues (~81k raw rows across 4 outfield tables, cleaned to 18,584 per table after mid-season transfer aggregation, plus goalkeeping). Position-aware cosine-similarity model in a live BigQuery-backed Streamlit app deployed via Docker and Coolify; 186 pytest tests.",
+    "description": "Python ETL (pandas, pyarrow) to GCS (Parquet) and BigQuery across 19 leagues: Europe's Big 5 (2017–2024, FBref), 15 European leagues (2024–2026, API-Football + Understat xG), and 4 US leagues (2024–2026, American Soccer Analysis). Role- and position-aware cosine-similarity model in a live BigQuery-backed Streamlit app (Players & Teams scouting, matchups, reports); Docker/Coolify, 444 pytest tests.",
     "technologies": [
       "Python",
       "pandas",
       "pyarrow",
       "BigQuery",
       "GCS",
+      "API-Football",
       "Streamlit",
       "Docker",
       "Coolify"
@@ -25,7 +26,7 @@
         "href": "https://github.com/M4G1C14N5/scouting-report"
       }
     ],
-    "image": "",
+    "image": "/projects/scouting-report.webp",
     "video": ""
   },
   {

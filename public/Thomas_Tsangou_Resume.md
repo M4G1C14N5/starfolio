@@ -1,5 +1,5 @@
 # THOMAS TSANGOU
-New York, NY | 929-586-1252 | thomastsangou@gmail.com | [Portfolio](https://thomas.camuedlabs.org) | [LinkedIn](https://www.linkedin.com/in/thomas-tsangou-ab99a218a/) | [GitHub](https://github.com/M4G1C14N5)
+New York, NY | thomastsangou@gmail.com | [Portfolio](https://thomas.camuedlabs.org) | [LinkedIn](https://www.linkedin.com/in/thomas-tsangou-ab99a218a/) | [GitHub](https://github.com/M4G1C14N5)
 
 ## SUMMARY
 Computer Science student (bachelor's coursework, one course remaining; A.A.S. completed) and bilingual (English/French) technical instructor specializing in the infrastructure and automation required to bring data and ML models to production. Experience spans Linux system administration, Docker orchestration, database migrations, and Python ETL/ELT pipelines.
@@ -56,10 +56,10 @@ Computer Science student (bachelor's coursework, one course remaining; A.A.S. co
 
 ## PROJECTS
 
-**Football (Soccer) Scouting Report** | [github.com/M4G1C14N5/scouting-report](https://github.com/M4G1C14N5/scouting-report)
+**Football (Soccer) Scouting Report (Scouting Hub)** | [github.com/M4G1C14N5/scouting-report](https://github.com/M4G1C14N5/scouting-report)
 
-- Built a Python ETL pipeline (pandas, pyarrow) from FBref to Google Cloud Storage (Parquet) and BigQuery covering 7 seasons (2017-2024) of Europe's Big 5 leagues (~20,340 scraped player-season rows per stat table across 4 outfield tables, ~81k rows total, cleaned to 18,584 per table after mid-season transfer aggregation, plus goalkeeping).
-- Built a position-aware cosine-similarity model in a Streamlit scouting app querying BigQuery live; deployed with Docker via Coolify and verified with 186 pytest tests.
+- Built a Python ETL pipeline (pandas, pyarrow) into Google Cloud Storage (Parquet) and BigQuery covering 19 leagues: Europe's Big 5 for 2017-2024 via FBref (~20,340 scraped player-season rows per stat table across 4 outfield tables, ~81k rows total, cleaned to 18,584 per table after mid-season transfer aggregation, plus goalkeeping), 15 European leagues for 2024-2026 via API-Football + Understat xG, and 4 US leagues (MLS, USL Championship, USL League One, MLS NEXT Pro) for 2024-2026 via American Soccer Analysis (ASA).
+- Built a role- and position-aware cosine-similarity model (NumPy) in a Streamlit scouting app querying BigQuery live (Players & Teams scouting, matchups, report export); deployed with Docker via Coolify and verified with 444 pytest tests.
 
 **Team of the Year Predictor** | [github.com/M4G1C14N5/DataMining](https://github.com/M4G1C14N5/DataMining) \hfill 2024
 

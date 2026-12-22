@@ -41,7 +41,37 @@ const iconMap: Record<string, React.ReactNode> = {
   Website: <Icons.globe className="size-3" />,
 };
 
-const projects = (projectsData as ProjectEntry[]).map((p) => ({
+const privateProjects: ProjectEntry[] = [
+  {
+    title: "Self-Hosted Homelab & Mission Control",
+    href: "",
+    dates: "Jun 2025 - Present",
+    active: true,
+    description:
+      "Administer 2 bare-metal Ubuntu servers hosting 14 apps, 9 services, and PostgreSQL via Coolify behind Cloudflare Tunnels, Zero Trust Access, and ZeroTier private networking. Built Mission Control (165 commits, ~24k lines JS/TS/SQL), a task-orchestration platform dispatching work to 4 AI agents and reporting results to Discord.",
+    technologies: [
+      "Ubuntu",
+      "Docker",
+      "Coolify",
+      "Cloudflare Zero Trust",
+      "ZeroTier",
+      "PostgreSQL",
+      "TypeScript",
+    ],
+    links: [],
+    image: "",
+    video: "",
+  },
+];
+
+const generatedProjects = projectsData as ProjectEntry[];
+const orderedProjects: ProjectEntry[] = [
+  ...generatedProjects.slice(0, 1),
+  ...privateProjects,
+  ...generatedProjects.slice(1),
+];
+
+const projects = orderedProjects.map((p) => ({
   ...p,
   links: p.links.map((link) => ({ ...link, icon: iconMap[link.type] ?? null })),
 }));
@@ -118,7 +148,6 @@ export const DATA = {
   ],
   contact: {
     email: "thomastsangou@gmail.com",
-    tel: "929-586-1252",
     social: {
       GitHub: {
         name: "GitHub",
@@ -150,11 +179,11 @@ export const DATA = {
   work: [
     {
       company: "LIAT (Certificat en Data Science)",
-      href: "",
+      href: "https://www.linkedin.com/company/loangotech/",
       badges: ["Education", "DevOps/MLOps"],
       location: "Remote",
       title: "DevOps and MLOps Instructor",
-      logoUrl: "",
+      logoUrl: "/logos/liat.webp",
       start: "Nov 2026",
       end: "Present",
       description:
@@ -162,11 +191,11 @@ export const DATA = {
     },
     {
       company: "Focus Mind Tutoring",
-      href: "",
+      href: "https://www.linkedin.com/company/focus-minds-tutoring/",
       badges: ["iOS", "Full-Stack"],
       location: "Newark, NJ",
       title: "Lead Developer (iOS app)",
-      logoUrl: "",
+      logoUrl: "/logos/focus-mind-tutoring.webp",
       start: "Oct 2026",
       end: "Present",
       description:

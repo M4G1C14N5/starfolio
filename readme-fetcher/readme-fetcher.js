@@ -11,7 +11,12 @@ const projectsJsonPath = path.resolve(__dirname, "../src/data/projects-generated
 async function fetchReadme(owner, repo) {
   try {
     const { data } = await octokit.repos.getReadme({ owner, repo });
-    const content = Buffer.from(data.content, "base64").toString("utf8");
+    const rawContent = Buffer.from(data.content, "base64").toString("utf8");
+    const content = rawContent.replace(
+      /!\[([^\]]*)\]\((?!https?:\/\/|\/|#|data:)([^)]+)\)/g,
+      (_, alt, relPath) =>
+        `![${alt}](https://raw.githubusercontent.com/${owner}/${repo}/HEAD/${relPath.replace(/^\.\//, "")})`
+    );
 
     const frontmatter = `---
 title: "${repo} README"
@@ -73,7 +78,13 @@ async function updateProjectsJson() {
     // File doesn't exist yet — start fresh
   }
 
-  const existingByHref = new Map(existing.map((p) => [p.href, p]));
+  const existingByHref = new Map();
+  for (const p of existing) {
+    if (p.href) existingByHref.set(p.href, p);
+    for (const link of p.links || []) {
+      if (link.href) existingByHref.set(link.href, p);
+    }
+  }
 
   const updated = [];
   for (const { owner, repo } of projectRepos) {
@@ -87,9 +98,9 @@ async function updateProjectsJson() {
       continue;
     }
 
-    const existingEntry = existingByHref.get(meta.href);
+    const existingEntry = existingByHref.get(meta.href) || existingByHref.get(expectedHref);
     if (existingEntry) {
-      // Preserve hand-curated description/dates/technologies; only sync active status
+      // Preserve hand-curated description/dates/technologies/image; only sync active status
       updated.push({ ...existingEntry, active: meta.active });
     } else {
       updated.push(meta);
@@ -100,19 +111,18 @@ async function updateProjectsJson() {
   console.log("Successfully updated projects-generated.json");
 }
 
-// Repos fetched for blog README posts
+// Repos fetched for blog README posts (DataMining omitted: 1-line stub README)
 const repos = [
   { owner: "M4G1C14N5", repo: "starfolio" },
-  { owner: "M4G1C14N5", repo: "DataMining" },
   { owner: "M4G1C14N5", repo: "Football-Analytics-Engine" },
   { owner: "M4G1C14N5", repo: "scouting-report" },
   { owner: "M4G1C14N5", repo: "Multi-tenant-RAG-Engine" },
 ];
 
-// Repos shown in the My Projects section
+// Repos shown in the My Projects section (private repos like Mission Control stay out)
 const projectRepos = [
-  { owner: "M4G1C14N5", repo: "DataMining" },
   { owner: "M4G1C14N5", repo: "scouting-report" },
+  { owner: "M4G1C14N5", repo: "DataMining" },
   { owner: "M4G1C14N5", repo: "Multi-tenant-RAG-Engine" },
 ];
 
