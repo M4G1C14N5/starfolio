@@ -14,6 +14,7 @@ interface BlurFadeTextProps {
   delay?: number;
   yOffset?: number;
   animateByCharacter?: boolean;
+  as?: "span" | "h1" | "p";
 }
 const BlurFadeText = ({
   text,
@@ -24,6 +25,7 @@ const BlurFadeText = ({
   delay = 0,
   yOffset = 8,
   animateByCharacter = false,
+  as = "span",
 }: BlurFadeTextProps) => {
   const defaultVariants: Variants = {
     hidden: { y: -yOffset, opacity: 0, filter: "blur(8px)" },
@@ -62,9 +64,11 @@ const BlurFadeText = ({
     );
   }
 
+  const MotionTag = as === "h1" ? motion.h1 : as === "p" ? motion.p : motion.span;
+
   return (
     <div className="flex">
-      <motion.span
+      <MotionTag
         initial="hidden"
         animate="visible"
         variants={combinedVariants}
@@ -76,7 +80,7 @@ const BlurFadeText = ({
         className={cn("inline-block", className)}
       >
         {text}
-      </motion.span>
+      </MotionTag>
     </div>
   );
 };

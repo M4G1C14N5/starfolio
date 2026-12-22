@@ -1,61 +1,79 @@
-# THOMAS TSANGOU 
-New York, NY | 929-586-1252 | thomastsangou@gmail.com | [Website](https://thomas.camuedlabs.org) | [LinkedIn](https://www.linkedin.com/in/thomas-tsangou-ab99a218a/) | [GitHub](https://github.com/M4G1C14N5)
+# THOMAS TSANGOU
+New York, NY | 929-586-1252 | thomastsangou@gmail.com | [Portfolio](https://thomas.camuedlabs.org) | [LinkedIn](https://www.linkedin.com/in/thomas-tsangou-ab99a218a/) | [GitHub](https://github.com/M4G1C14N5)
 
 ## SUMMARY
-Computer Science educator and data engineer with experience teaching AI, cybersecurity, and STEAM to 200+ students across Work Ed and Morrison Mentors. Built production-style projects in Python, Docker, and Airflow, and bring that hands-on technical background into the classroom.
-
-## EDUCATION
-**Hunter College/CUNY** | New York, NY \hfill Aug 2020-Present  
-*Bachelor of Arts, Computer Science, Minor in Mathematics*
-
-**NYC College of Technology/CUNY** | Brooklyn, NY \hfill Aug 2017-Aug 2020  
-*Associate of Applied Science, Computer Systems Technology*
+Computer Science student (bachelor's coursework, one course remaining; A.A.S. completed) and bilingual (English/French) technical instructor specializing in the infrastructure and automation required to bring data and ML models to production. Experience spans Linux system administration, Docker orchestration, database migrations, and Python ETL/ELT pipelines.
 
 ## SKILLS
 
-- **Data Science & Machine Learning:** Predictive Modeling, ETL, Data Pipelines, Feature Engineering, Exploratory Data Analysis (EDA), Data Quality Validation (GX Core)
-- **Infrastructure & Networking:** Linux System Administration (Ubuntu), Reverse Proxy, DNS Management, VPN Configuration, SSH Hardening, Docker Orchestration, Apache Airflow (DAGs)
-- **Programming & Databases:** Python (Pandas, Scikit-learn, NumPy), R, C++, SQL, Node.js, Next.js, Git version control, TypeScript, Bash, PostgreSQL
-- **Tools:** Power BI, IBM Cloud, IBM Guardium, Streamlit, Microsoft Excel, IBM WatsonX
+- **Languages:** Python, TypeScript, SQL, Bash
+- **Data & ML:** pandas, NumPy, pyarrow, scikit-learn, BigQuery, Google Cloud Storage (Parquet), Power BI (embedded Python/pandas), Microsoft Excel (pywin32 automation), Selenium, data acquisition pipelines, feature engineering
+- **Infra & Ops:** Linux (Ubuntu), Docker, PostgreSQL, Apache Airflow, Coolify, Cloudflare Tunnels / Zero Trust, ZeroTier, REST APIs
+- **Web & Mobile:** Next.js, React, Node.js, Astro, Streamlit, SwiftUI, Supabase, Stripe, Stream Chat
+- **Spoken Languages:** English, French (Bilingual)
 
 ## EXPERIENCE
 
-**IBM Corporation** | Data Engineering Intern \hfill Feb 2023-Jan 2024  
+**LIAT (Certificat en Data Science)** | DevOps and MLOps Instructor (Remote) \hfill Nov 2026 - Present
 
-- Automated onboarding of 10,000 databases into IBM Guardium using Python scripting and REST APIs, streamlining repetitive tasks.
-- Developed a Power BI project to integrate Python Scripts for team-wide deployment, improving data processing and reporting efficiency.
-- Enhanced data analysis capabilities by generating detailed reports with pandas, and automating Excel interactions using pywin32.
+- Teach CDS213 (DevOps and MLOps) with weekly live sessions for a data science certificate program.
+- Design course content, hands-on labs, quizzes, and the final project, adapting the official syllabus toward practical work.
+- Guide students with basic Python and little Git experience through building a running project in their own GitHub repository using Linux (WSL).
+- Deliver bilingual instruction: materials in English with explanations and quizzes in French.
 
-**IBM Corporation** | Talent Acquisition Intern \hfill Jun 2022-Dec 2022 
+**Focus Mind Tutoring** | Lead Developer (iOS app), Newark, NJ \hfill Oct 2026 - Present
 
-- Collaborated with key stakeholders and a team of software developers to design, implement, and maintain new features for the Select for IBM (SFI) software.
-- Managed and optimized a Cloudant (NoSQL) Database using TypeScript, ensuring efficient data handling and robust error management.
+- Delivered 6+ full-stack features for a production iOS tutoring app (SwiftUI, Supabase, Stripe, Stream Chat), maintaining zero regressions across 1,020+ database tests and 425 app tests.
+- Led a database migration restructuring account architecture for multi-child families, scoping impact across 58 database functions and 49 Swift files before shipping a phased, zero-downtime rollout with exact pre/post invoice reconciliation on $988.75 in live transaction data.
+- Designed and implemented frequency-aware billing logic (weekly, monthly, pay-as-you-go), catching and correcting two production-logic defects before deployment.
+- Led a WCAG 2.1 AA accessibility remediation prioritizing 5 compliance-blocking contrast fixes (improved from 1.5:1 to over 5:1) and established a dev/prod branch-isolation deployment workflow.
 
-**Work Ed** | Program Lead \hfill Jan 2024-Present  
+**Work Ed** | AI Instructor & Program Lead, New York, NY \hfill Jan 2024 - Present
 
-- Developing and delivering lessons on AI concepts and chatbot development to over 100 students.
-- Translated complex technical requirements into engaging learning modules, coaching students on creating AI-powered chatbots with IBM WatsonX Assistant.
+- Lead classes across ~3 programs per year, teaching AI concepts, prompt engineering, and chatbot development to 100+ students and guiding them through training classification models.
+- Rated 4.96/5 (staff) and 4.83/5 (program) by participants of the Brooklyn STEAM Cyber/AI Pre-Apprenticeship program (2026 post-survey, n=23).
+- Led AI workshops at Amazon for 60+ attendees (students and Amazon employees).
 
-**Morrison Mentors** | Lead Instructor \hfill Nov 2024-Nov 2025  
+**Morrison Mentors** | Lead Instructor, New York, NY \hfill Nov 2024 - Nov 2025
 
-- Led STEAM education programs across four school locations, delivering engaging, hands-on classes to over 100 students in robotics, programming, and web design.
-- Guided students and Junior instructors in applying the scientific method to structure, lifestyle, and interpret data sets for hypothesis testing.
-- Acted as the primary point of contact for workshop logistics, managing equipment, materials, and learning environments for the team.
+- Led STEAM education programs in robotics, programming, and web design.
+- Taught students to apply the scientific method to structure and visualize data sets.
 
-## LEADERSHIP & PROJECTS  
+**Headstarter AI** | Software Engineering Fellow (Remote) \hfill Jul 2024 - Dec 2024
 
-**Headstarter AI** | Software Engineering Fellow \hfill Jul 2024 - Aug 2024  
+- Completed an intensive 7-week fellowship focused on shipping production-ready code.
+- Built and deployed 5 AI applications, prioritizing rapid prototyping and clean architecture.
 
-- Participating in a 7-week remote fellowship focused on building 5 AI projects and a capstone project.
+**IBM Corporation** | Data Engineering Intern (Security), New York, NY \hfill Feb 2023 - Jan 2024
 
-**Football Analytics Engine (FAE)** | Lead Developer & Architect \hfill July 2024-Present  
+- Automated onboarding of 10,000 databases into IBM Guardium using Python and REST APIs, cutting onboarding time from hours to minutes and clearing a massive data-governance backlog.
+- Improved team reporting by embedding Python and pandas directly into Power BI, generating detailed pandas reports, and automating Excel workflows with pywin32.
 
-- Architected a modular analytics platform using Docker to orchestrate PostgreSQL, Streamlit, and ETL workers, ensuring a scalable microservices environment for sports data processing.
-- Engineered automated ETL pipelines via Apache Airflow (DAGs), utilizing Selenium and Headless Chromium to extract multi-season player and squad metrics from FBRef while bypassing anti-bot measures.
-- Integrated MLOps best practices by enforcing data quality through GX Core (Great Expectations) and deploying predictive models to identify top-performing players and squads.
+**IBM Corporation** | Talent Acquisition Intern, New York, NY \hfill Jun 2022 - Dec 2022
 
-**On-Premise Private Cloud Infrastructure** | System Architect \hfill Jun 2025-Present  
+- Maintained new features for Select for IBM (SFI) alongside developers and stakeholders.
+- Managed and optimized a Cloudant (NoSQL) database with TypeScript.
 
-- Provisioned and hardened a bare-metal Ubuntu Server on workstation-class hardware (i7 vPro, 32GB RAM), enforcing strict SSH key-based authentication access controls.
-- Architected a secure remote network layer utilizing Cloudflare Tunnels and Zero Trust Access policies to mandate identity-based authentication (OTP) for internal admin panels.
-- Orchestrated containerized services via Docker/Portainer and bridged Ollama-hosted local models (Qwen, Llama) to agentic IDEs via custom OpenAI-compatible API endpoints.
+## PROJECTS
+
+**Football (Soccer) Scouting Report** | [github.com/M4G1C14N5/scouting-report](https://github.com/M4G1C14N5/scouting-report)
+
+- Built a Python ETL pipeline (pandas, pyarrow) from FBref to Google Cloud Storage (Parquet) and BigQuery covering 7 seasons (2017-2024) of Europe's Big 5 leagues (~20,340 scraped player-season rows per stat table across 4 outfield tables, ~81k rows total, cleaned to 18,584 per table after mid-season transfer aggregation, plus goalkeeping).
+- Built a position-aware cosine-similarity model in a Streamlit scouting app querying BigQuery live; deployed with Docker via Coolify and verified with 186 pytest tests.
+
+**Team of the Year Predictor** | [github.com/M4G1C14N5/DataMining](https://github.com/M4G1C14N5/DataMining) \hfill 2024
+
+- Built an end-to-end ML pipeline over 16 seasons of scraped data with Scikit-learn and Pandas, plus CI/CD scaffolding.
+
+**Self-Hosted Homelab & Mission Control** \hfill Jun 2025 - Present
+
+- Administer 2 bare-metal Ubuntu servers hosting 14 apps, 9 services, and PostgreSQL via Docker and Coolify behind Cloudflare Tunnels, Zero Trust Access, and ZeroTier private networking.
+- Built Mission Control (165 commits, ~24k lines JS/TS/SQL), a task-orchestration platform dispatching work to 4 AI agents and reporting results to Discord.
+
+## EDUCATION
+
+**Hunter College / CUNY** | New York, NY \hfill Expected May 2027
+*Bachelor of Arts, Computer Science, Minor in Mathematics (one course remaining; Aug 2020 - Present)*
+
+**NYC College of Technology / CUNY** | Brooklyn, NY \hfill Aug 2017 - Aug 2020
+*Associate of Applied Science, Computer Systems Technology*

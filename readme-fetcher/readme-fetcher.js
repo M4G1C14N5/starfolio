@@ -103,7 +103,7 @@ async function updateProjectsJson() {
 // Repos fetched for blog README posts
 const repos = [
   { owner: "M4G1C14N5", repo: "starfolio" },
-  { owner: "M4G1C14N5", repo: "Data-Mining-TOTY-Prediction" },
+  { owner: "M4G1C14N5", repo: "DataMining" },
   { owner: "M4G1C14N5", repo: "Football-Analytics-Engine" },
   { owner: "M4G1C14N5", repo: "scouting-report" },
   { owner: "M4G1C14N5", repo: "Multi-tenant-RAG-Engine" },
@@ -111,7 +111,7 @@ const repos = [
 
 // Repos shown in the My Projects section
 const projectRepos = [
-  { owner: "M4G1C14N5", repo: "Data-Mining-TOTY-Prediction" },
+  { owner: "M4G1C14N5", repo: "DataMining" },
   { owner: "M4G1C14N5", repo: "scouting-report" },
   { owner: "M4G1C14N5", repo: "Multi-tenant-RAG-Engine" },
 ];

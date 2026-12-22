@@ -62,6 +62,7 @@ export function ProjectCard({
           href={href || "#"}
           target="_blank"
           rel="noopener noreferrer"
+          aria-label={`View ${title}`}
           className="block"
         >
           {video ? (

@@ -1,29 +1,19 @@
 [
   {
-    "title": "Team of the Year Predictor",
-    "href": "https://github.com/M4G1C14N5/Data-Mining-TOTY-Prediction",
-    "dates": "2024",
-    "active": true,
-    "description": "Built an end-to-end predictive modeling pipeline, handling data ingestion by scraping 16 seasons of data and performing critical feature engineering. Established the foundation for a CI/CD pipeline to automate workflows.",
-    "technologies": ["Python", "Scikit-learn", "Pandas", "CI/CD", "Predictive Modeling"],
-    "links": [
-      { "type": "GitHub", "href": "https://github.com/M4G1C14N5/Data-Mining-TOTY-Prediction" }
-    ],
-    "image": "",
-    "video": ""
-  },
-  {
     "title": "Football (Soccer) Scouting Report",
     "href": "https://fae.camuedlabs.org/",
-    "dates": "July 2024 - Present",
+    "dates": "Jul 2024 - Present",
     "active": true,
-    "description": "Engineered a resilient data acquisition pipeline combining static and dynamic scraping techniques, implementing a fault-tolerant system with custom retry logic and exponential backoff.",
+    "description": "Python ETL (pandas, pyarrow) from FBref to Google Cloud Storage (Parquet) and BigQuery across 7 seasons (2017-2024) of Europe's Big 5 leagues (~81k raw rows across 4 outfield tables, cleaned to 18,584 per table after mid-season transfer aggregation, plus goalkeeping). Position-aware cosine-similarity model in a live BigQuery-backed Streamlit app deployed via Docker and Coolify; 186 pytest tests.",
     "technologies": [
       "Python",
+      "pandas",
+      "pyarrow",
+      "BigQuery",
+      "GCS",
+      "Streamlit",
       "Docker",
-      "PostgreSQL",
-      "Apache Airflow",
-      "Selenium"
+      "Coolify"
     ],
     "links": [
       {
@@ -33,6 +23,28 @@
       {
         "type": "GitHub",
         "href": "https://github.com/M4G1C14N5/scouting-report"
+      }
+    ],
+    "image": "",
+    "video": ""
+  },
+  {
+    "title": "Team of the Year Predictor",
+    "href": "https://github.com/M4G1C14N5/DataMining",
+    "dates": "2024",
+    "active": true,
+    "description": "End-to-end ML pipeline over 16 seasons of scraped data using Scikit-learn and Pandas, with feature engineering and CI/CD scaffolding.",
+    "technologies": [
+      "Python",
+      "Scikit-learn",
+      "Pandas",
+      "CI/CD",
+      "Predictive Modeling"
+    ],
+    "links": [
+      {
+        "type": "GitHub",
+        "href": "https://github.com/M4G1C14N5/DataMining"
       }
     ],
     "image": "",
