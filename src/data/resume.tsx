@@ -5,10 +5,8 @@ import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
 import { Typescript } from "@/components/ui/svgs/typescript";
 import { Nodejs } from "@/components/ui/svgs/nodejs";
 import { Python } from "@/components/ui/svgs/python";
-import { Golang } from "@/components/ui/svgs/golang";
 import { Postgresql } from "@/components/ui/svgs/postgresql";
 import { Docker } from "@/components/ui/svgs/docker";
-import { Kubernetes } from "@/components/ui/svgs/kubernetes";
 import { Astro } from "@/components/ui/svgs/astro";
 import projectsData from "../data/projects-generated.json";
 
@@ -19,15 +17,110 @@ type ProjectEntry = {
   image: string; video: string;
 };
 
+type SkillEntry = {
+  name: string;
+  icon?: React.ComponentType<{ className?: string }>;
+};
+
+type PhotoEntry = {
+  src: string;
+  alt: string;
+};
+
+type HackathonEntry = {
+  title: string;
+  dates: string;
+  location: string;
+  description: string;
+  image?: string;
+  links?: readonly { title: string; href: string; icon?: React.ReactNode }[];
+};
+
 const iconMap: Record<string, React.ReactNode> = {
   GitHub: <Icons.github className="size-3" />,
   Website: <Icons.globe className="size-3" />,
 };
 
-const projects = (projectsData as ProjectEntry[]).map((p) => ({
+const curatedProjects: ProjectEntry[] = [
+  {
+    title: "Mission Control",
+    href: "https://github.com/M4G1C14N5/mission-control",
+    dates: "Jun 2025 - Present",
+    active: true,
+    description:
+      "Task-orchestration platform (165 commits, ~24k lines JS/TS/SQL) that dispatches work to 4 AI agents, monitors collector health, alerts, and quota usage, and reports results to Discord.",
+    technologies: [
+      "TypeScript",
+      "Next.js",
+      "PostgreSQL",
+      "Node.js",
+      "Docker",
+      "SQL",
+    ],
+    links: [
+      {
+        type: "GitHub",
+        href: "https://github.com/M4G1C14N5/mission-control",
+      },
+    ],
+    image: "/projects/mission-control.webp",
+    video: "",
+  },
+  {
+    title: "Self-Hosted Homelab",
+    href: "",
+    dates: "Jun 2025 - Present",
+    active: true,
+    description:
+      "Administer 2 bare-metal Ubuntu servers hosting 14 apps, 9 services, and PostgreSQL via Coolify, exposed through Cloudflare Tunnels and Zero Trust Access over a ZeroTier private network.",
+    technologies: [
+      "Ubuntu",
+      "Docker",
+      "Coolify",
+      "Cloudflare Zero Trust",
+      "ZeroTier",
+      "PostgreSQL",
+    ],
+    links: [],
+    image: "/projects/homelab.webp",
+    video: "",
+  },
+];
+
+const generatedProjects = projectsData as ProjectEntry[];
+const orderedProjects: ProjectEntry[] = [
+  ...generatedProjects.slice(0, 1),
+  ...curatedProjects,
+  ...generatedProjects.slice(1),
+];
+
+const projects = orderedProjects.map((p) => ({
   ...p,
   links: p.links.map((link) => ({ ...link, icon: iconMap[link.type] ?? null })),
 }));
+
+const skills: readonly SkillEntry[] = [
+  { name: "Python", icon: Python },
+  { name: "TypeScript", icon: Typescript },
+  { name: "SQL" },
+  { name: "Bash" },
+  { name: "PostgreSQL", icon: Postgresql },
+  { name: "BigQuery" },
+  { name: "pandas" },
+  { name: "scikit-learn" },
+  { name: "Apache Airflow" },
+  { name: "Linux" },
+  { name: "Docker", icon: Docker },
+  { name: "REST APIs" },
+  { name: "Next.js", icon: NextjsIconDark },
+  { name: "React", icon: ReactLight },
+  { name: "Node.js", icon: Nodejs },
+  { name: "Astro", icon: Astro },
+  { name: "Streamlit" },
+  { name: "SwiftUI" },
+  { name: "Supabase" },
+  { name: "Stripe" },
+];
 
 export const DATA = {
   name: "Thomas Tsangou",
@@ -36,10 +129,10 @@ export const DATA = {
   location: "New York, NY",
   locationLink: "https://www.google.com/maps/place/New+York,+NY",
   description:
-    "Building Scalable Data Pipelines and Production-Ready AI Systems.",
+    "Data & infrastructure engineer and bilingual technical instructor building Python ETL pipelines, Docker systems, and production-ready ML.",
   summary:
-    "Computer Science educator and data engineer with experience teaching AI, cybersecurity, and STEAM to 200+ students across Work Ed and Morrison Mentors. Built production-style projects in Python, Docker, and Airflow, and bring that hands-on technical background into the classroom.",
-  avatarUrl: "/worked.png",
+    "Computer Science student (bachelor's coursework, one course remaining; A.A.S. completed) and bilingual (English/French) technical instructor specializing in the infrastructure and automation required to bring data and ML models to production. Experience spans Linux system administration, Docker orchestration, database migrations, and Python ETL/ELT pipelines at the intersection of infrastructure, data, and machine learning.",
+  avatarUrl: "/avatar.webp",
   ogImage: "/og_image.png",
   sections: {
     about: { order: 1, enabled: true, heading: "About" },
@@ -50,7 +143,7 @@ export const DATA = {
       order: 5, enabled: true,
       label: "My Projects",
       heading: "Check out my latest work",
-      text: "I've worked on a variety of projects, from simple websites to complex web applications. Here are a few of my favorites.",
+      text: "Selected data engineering, machine learning, and AI projects.",
     },
     hackathons: {
       order: 7, enabled: false, // disabling hackathons section as not relevant
@@ -66,39 +159,18 @@ export const DATA = {
       order: 8, enabled: true,
       label: "Contact",
       heading: "Get in Touch",
-      text: "Want to chat? Just shoot me an email and I'll respond whenever I can.",
-    },
-    capabilities: {
-      order: 9, enabled: true,
-      heading: "What can I do?",
-      text: "I build robust data systems and AI-powered solutions.",
-      items: [
-        "Data Engineering (ETL/ELT)",
-        "Predictive Modeling",
-        "Linux System Architecture",
-        "Container Orchestration (Docker)",
-        "Chatbot (in-progress)",
-      ],
+      text: "Want to chat? Send me an email and I'll respond as soon as I can.",
     },
   },
-  photos: [],
-  skills: [
-    { name: "Python", icon: Python },
-    { name: "Docker", icon: Docker },
-    { name: "Postgres", icon: Postgresql },
-    { name: "Next.js", icon: NextjsIconDark },
-    { name: "Typescript", icon: Typescript },
-    { name: "Node.js", icon: Nodejs },
-    { name: "React", icon: ReactLight },
-    { name: "Astro", icon: Astro },
-  ],
+  photos: [] as readonly PhotoEntry[],
+  hackathons: [] as readonly HackathonEntry[],
+  skills,
   navbar: [
     { href: "/", icon: House, label: "Home" },
     { href: "/blog", icon: Library, label: "Blog" },
   ],
   contact: {
     email: "thomastsangou@gmail.com",
-    tel: "929-586-1252",
     social: {
       GitHub: {
         name: "GitHub",
@@ -129,6 +201,30 @@ export const DATA = {
 
   work: [
     {
+      company: "LIAT (Certificat en Data Science)",
+      href: "https://www.linkedin.com/company/loangotech/",
+      badges: ["Education", "DevOps/MLOps"],
+      location: "Remote",
+      title: "DevOps and MLOps Instructor",
+      logoUrl: "/logos/liat.webp",
+      start: "Nov 2026",
+      end: "Present",
+      description:
+        "Teach CDS213 (DevOps and MLOps) with weekly live sessions for a data science certificate program. Design course content, hands-on labs, quizzes, and the final project, guiding students with Linux (WSL), Python, and Git through shipping a running project in their own GitHub repository. Deliver bilingual instruction with English materials and French explanations and quizzes.",
+    },
+    {
+      company: "Focus Mind Tutoring",
+      href: "https://www.linkedin.com/company/focus-minds-tutoring/",
+      badges: ["iOS", "Full-Stack"],
+      location: "Newark, NJ",
+      title: "Lead Developer (iOS app)",
+      logoUrl: "/logos/focus-mind-tutoring.webp",
+      start: "Oct 2026",
+      end: "Present",
+      description:
+        "Delivered 6+ full-stack features for a production iOS tutoring app (SwiftUI, Supabase, Stripe, Stream Chat) with zero regressions across 1,020+ database tests and 425 app tests. Led a phased, zero-downtime multi-child account database migration across 58 database functions and 49 Swift files with exact pre/post reconciliation on $988.75 in live transactions. Built frequency-aware billing logic, led WCAG 2.1 AA contrast remediation (5 compliance-blocking fixes), and enforced dev/prod branch-isolation deployment gates.",
+    },
+    {
       company: "Work Ed",
       href: "https://worked.com/",
       badges: ["Education", "AI"],
@@ -138,7 +234,7 @@ export const DATA = {
       start: "Jan 2024",
       end: "Present",
       description:
-        "Developing and delivering lessons on AI concepts and chatbot development to over 100 students. Guided students through practical prompt engineering and training their own classification models.",
+        "Lead classes across ~3 programs per year, teaching AI concepts, prompt engineering, and chatbot development to 100+ students and guiding them through training classification models. Rated 4.96/5 (staff) and 4.83/5 (program) by participants of the Brooklyn STEAM Cyber/AI Pre-Apprenticeship program (2026 post-survey, n=23). Led AI workshops at Amazon for 60+ attendees.",
     },
     {
       company: "Morrison Mentors",
@@ -150,7 +246,7 @@ export const DATA = {
       start: "Nov 2024",
       end: "Nov 2025",
       description:
-        "Led STEAM education programs delivering engaging classes in robotics, programming, and web design. Guided students in applying the scientific method to structure and visualize data sets.",
+        "Led STEAM education programs in robotics, programming, and web design. Taught students to apply the scientific method to structure and visualize data sets.",
     },
     {
       company: "Headstarter AI",
@@ -160,9 +256,9 @@ export const DATA = {
       title: "Software Engineering Fellow",
       logoUrl: "https://www.google.com/s2/favicons?domain=headstarter.co&sz=128",
       start: "Jul 2024",
-      end: "Aug 2024",
+      end: "Dec 2024",
       description:
-        "Completed an intensive 7-week fellowship focused on shipping production-ready code. Built and deployed 5 different AI applications, prioritizing rapid prototyping and clean architecture.",
+        "Completed an intensive 7-week fellowship focused on shipping production-ready code. Built and deployed 5 AI applications, prioritizing rapid prototyping and clean architecture.",
     },
     {
       company: "IBM Corporation",
@@ -174,7 +270,7 @@ export const DATA = {
       start: "Feb 2023",
       end: "Jan 2024",
       description:
-        "Automated onboarding of 10,000 databases into IBM Guardium using Python scripting and REST APIs, clearing a massive data governance backlog. Improved team's reporting capabilities by embedding Python and pandas directly into Power BI.",
+        "Automated onboarding of 10,000 databases into IBM Guardium using Python and REST APIs, cutting onboarding time from hours to minutes and clearing a massive data-governance backlog. Embedded Python and pandas directly into Power BI, generated detailed reports with pandas, and automated Excel workflows with pywin32.",
     },
     {
       company: "IBM Corporation",
@@ -186,22 +282,22 @@ export const DATA = {
       start: "Jun 2022",
       end: "Dec 2022",
       description:
-        "Collaborated with key stakeholders and developers to maintain new features for Select for IBM (SFI). Managed and optimized a Cloudant (NoSQL) Database using TypeScript.",
+        "Maintained new features for Select for IBM (SFI) alongside developers and stakeholders. Managed and optimized a Cloudant (NoSQL) database with TypeScript.",
     },
   ],
   education: [
     {
-      school: "Hunter College/CUNY",
+      school: "Hunter College / CUNY",
       href: "https://hunter.cuny.edu",
-      degree: "Bachelor of Arts, Computer Science",
+      degree: "B.A. Computer Science, Minor in Mathematics (one course remaining)",
       logoUrl: "https://www.google.com/s2/favicons?domain=hunter.cuny.edu&sz=128",
       start: "Aug 2020",
-      end: "Present",
+      end: "Expected May 2027",
     },
     {
-      school: "NYC College of Technology/CUNY",
+      school: "NYC College of Technology / CUNY",
       href: "https://citytech.cuny.edu",
-      degree: "Associate of Applied Science, Computer Systems Technology",
+      degree: "A.A.S. Computer Systems Technology",
       logoUrl: "https://www.google.com/s2/favicons?domain=citytech.cuny.edu&sz=128",
       start: "Aug 2017",
       end: "Aug 2020",

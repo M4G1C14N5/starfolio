@@ -1,7 +1,7 @@
 ---
 title: "Football-Analytics-Engine README"
-publishedAt: "2026-05-26"
-updatedAt: "2026-05-26"
+publishedAt: "2026-12-22"
+updatedAt: "2026-12-22"
 author: "Thomas Tsangou"
 summary: "Auto-fetched README from M4G1C14N5/Football-Analytics-Engine"
 ---
