@@ -1,0 +1,202 @@
+{
+  "name": "Thomas Tsangou",
+  "initials": "TT",
+  "url": "https://thomas.camuedlabs.org",
+  "location": "New York, NY",
+  "locationLink": "https://www.google.com/maps/place/New+York,+NY",
+  "description": "Data & infrastructure engineer and bilingual technical instructor building Python ETL pipelines, Docker systems, and production-ready ML.",
+  "summary": "Computer Science student (bachelor's coursework, one course remaining; A.A.S. completed) and bilingual (English/French) technical instructor specializing in the infrastructure and automation required to bring data and ML models to production. Experience spans Linux system administration, Docker orchestration, database migrations, and Python ETL/ELT pipelines at the intersection of infrastructure, data, and machine learning.",
+  "avatarUrl": "/avatar.webp",
+  "ogImage": "/og_image.png",
+  "contact": {
+    "email": "thomastsangou@gmail.com",
+    "githubUrl": "https://github.com/M4G1C14N5",
+    "linkedinUrl": "https://www.linkedin.com/in/thomas-tsangou-ab99a218a/",
+    "resumeUrl": "/Thomas_Tsangou_Resume.pdf"
+  },
+  "skills": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "SQL"
+    },
+    {
+      "name": "Bash"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "BigQuery"
+    },
+    {
+      "name": "pandas"
+    },
+    {
+      "name": "scikit-learn"
+    },
+    {
+      "name": "Apache Airflow"
+    },
+    {
+      "name": "Linux"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "REST APIs"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextjs"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodejs"
+    },
+    {
+      "name": "Astro",
+      "icon": "astro"
+    },
+    {
+      "name": "Streamlit"
+    },
+    {
+      "name": "SwiftUI"
+    },
+    {
+      "name": "Supabase"
+    },
+    {
+      "name": "Stripe"
+    }
+  ],
+  "work": [
+    {
+      "company": "LIAT (Certificat en Data Science)",
+      "href": "https://www.linkedin.com/company/loangotech/",
+      "badges": [
+        "Education",
+        "DevOps/MLOps"
+      ],
+      "location": "Remote",
+      "title": "DevOps and MLOps Instructor",
+      "logoUrl": "/logos/liat.webp",
+      "start": "Nov 2026",
+      "end": "Present",
+      "description": "Teach CDS213 (DevOps and MLOps) with weekly live sessions for a data science certificate program. Design course content, hands-on labs, quizzes, and the final project, guiding students with Linux (WSL), Python, and Git through shipping a running project in their own GitHub repository. Deliver bilingual instruction with English materials and French explanations and quizzes."
+    },
+    {
+      "company": "Focus Mind Tutoring",
+      "href": "https://www.linkedin.com/company/focus-minds-tutoring/",
+      "badges": [
+        "iOS",
+        "Full-Stack"
+      ],
+      "location": "Newark, NJ",
+      "title": "Lead Developer (iOS app)",
+      "logoUrl": "/logos/focus-mind-tutoring.webp",
+      "start": "Oct 2026",
+      "end": "Present",
+      "description": "Delivered 6+ full-stack features for a production iOS tutoring app (SwiftUI, Supabase, Stripe, Stream Chat) with zero regressions across 1,020+ database tests and 425 app tests. Led a phased, zero-downtime multi-child account database migration across 58 database functions and 49 Swift files with exact pre/post reconciliation on $988.75 in live transactions. Built frequency-aware billing logic, led WCAG 2.1 AA contrast remediation (5 compliance-blocking fixes), and enforced dev/prod branch-isolation deployment gates."
+    },
+    {
+      "company": "Work Ed",
+      "href": "https://worked.com/",
+      "badges": [
+        "Education",
+        "AI"
+      ],
+      "location": "New York, NY",
+      "title": "AI Instructor & Program Lead",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=worked.com&sz=128",
+      "start": "Jan 2024",
+      "end": "Present",
+      "description": "Lead classes across ~3 programs per year, teaching AI concepts, prompt engineering, and chatbot development to 100+ students and guiding them through training classification models. Rated 4.96/5 (staff) and 4.83/5 (program) by participants of the Brooklyn STEAM Cyber/AI Pre-Apprenticeship program (2026 post-survey, n=23). Led AI workshops at Amazon for 60+ attendees."
+    },
+    {
+      "company": "Morrison Mentors",
+      "href": "https://www.mmentors.org/",
+      "badges": [
+        "Education",
+        "STEAM"
+      ],
+      "location": "New York, NY",
+      "title": "Lead Instructor",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=mmentors.org&sz=128",
+      "start": "Nov 2024",
+      "end": "Nov 2025",
+      "description": "Led STEAM education programs in robotics, programming, and web design. Taught students to apply the scientific method to structure and visualize data sets."
+    },
+    {
+      "company": "Headstarter AI",
+      "href": "https://headstarter.co/",
+      "badges": [
+        "Fellowship"
+      ],
+      "location": "Remote",
+      "title": "Software Engineering Fellow",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=headstarter.co&sz=128",
+      "start": "Jul 2024",
+      "end": "Dec 2024",
+      "description": "Completed an intensive 7-week fellowship focused on shipping production-ready code. Built and deployed 5 AI applications, prioritizing rapid prototyping and clean architecture."
+    },
+    {
+      "company": "IBM Corporation",
+      "href": "https://ibm.com",
+      "badges": [
+        "Data Engineering"
+      ],
+      "location": "New York, NY",
+      "title": "Data Engineering Intern (Security)",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128",
+      "start": "Feb 2023",
+      "end": "Jan 2024",
+      "description": "Automated onboarding of 10,000 databases into IBM Guardium using Python and REST APIs, cutting onboarding time from hours to minutes and clearing a massive data-governance backlog. Embedded Python and pandas directly into Power BI, generated detailed reports with pandas, and automated Excel workflows with pywin32."
+    },
+    {
+      "company": "IBM Corporation",
+      "href": "https://ibm.com",
+      "badges": [
+        "Software Engineering"
+      ],
+      "location": "New York, NY",
+      "title": "Talent Acquisition Intern",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=ibm.com&sz=128",
+      "start": "Jun 2022",
+      "end": "Dec 2022",
+      "description": "Maintained new features for Select for IBM (SFI) alongside developers and stakeholders. Managed and optimized a Cloudant (NoSQL) database with TypeScript."
+    }
+  ],
+  "education": [
+    {
+      "school": "Hunter College / CUNY",
+      "href": "https://hunter.cuny.edu",
+      "degree": "B.A. Computer Science, Minor in Mathematics (one course remaining)",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=hunter.cuny.edu&sz=128",
+      "start": "Aug 2020",
+      "end": "Expected May 2027"
+    },
+    {
+      "school": "NYC College of Technology / CUNY",
+      "href": "https://citytech.cuny.edu",
+      "degree": "A.A.S. Computer Systems Technology",
+      "logoUrl": "https://www.google.com/s2/favicons?domain=citytech.cuny.edu&sz=128",
+      "start": "Aug 2017",
+      "end": "Aug 2020"
+    }
+  ]
+}
