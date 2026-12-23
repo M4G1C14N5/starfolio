@@ -41,14 +41,38 @@ const iconMap: Record<string, React.ReactNode> = {
   Website: <Icons.globe className="size-3" />,
 };
 
-const privateProjects: ProjectEntry[] = [
+const curatedProjects: ProjectEntry[] = [
   {
-    title: "Self-Hosted Homelab & Mission Control",
+    title: "Mission Control",
+    href: "https://github.com/M4G1C14N5/mission-control",
+    dates: "Jun 2025 - Present",
+    active: true,
+    description:
+      "Task-orchestration platform (165 commits, ~24k lines JS/TS/SQL) that dispatches work to 4 AI agents, monitors collector health, alerts, and quota usage, and reports results to Discord.",
+    technologies: [
+      "TypeScript",
+      "Next.js",
+      "PostgreSQL",
+      "Node.js",
+      "Docker",
+      "SQL",
+    ],
+    links: [
+      {
+        type: "GitHub",
+        href: "https://github.com/M4G1C14N5/mission-control",
+      },
+    ],
+    image: "/projects/mission-control.webp",
+    video: "",
+  },
+  {
+    title: "Self-Hosted Homelab",
     href: "",
     dates: "Jun 2025 - Present",
     active: true,
     description:
-      "Administer 2 bare-metal Ubuntu servers hosting 14 apps, 9 services, and PostgreSQL via Coolify behind Cloudflare Tunnels, Zero Trust Access, and ZeroTier private networking. Built Mission Control (165 commits, ~24k lines JS/TS/SQL), a task-orchestration platform dispatching work to 4 AI agents and reporting results to Discord.",
+      "Administer 2 bare-metal Ubuntu servers hosting 14 apps, 9 services, and PostgreSQL via Coolify, exposed through Cloudflare Tunnels and Zero Trust Access over a ZeroTier private network.",
     technologies: [
       "Ubuntu",
       "Docker",
@@ -56,10 +80,9 @@ const privateProjects: ProjectEntry[] = [
       "Cloudflare Zero Trust",
       "ZeroTier",
       "PostgreSQL",
-      "TypeScript",
     ],
     links: [],
-    image: "",
+    image: "/projects/homelab.webp",
     video: "",
   },
 ];
@@ -67,7 +90,7 @@ const privateProjects: ProjectEntry[] = [
 const generatedProjects = projectsData as ProjectEntry[];
 const orderedProjects: ProjectEntry[] = [
   ...generatedProjects.slice(0, 1),
-  ...privateProjects,
+  ...curatedProjects,
   ...generatedProjects.slice(1),
 ];
 
