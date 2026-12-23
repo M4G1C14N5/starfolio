@@ -1,46 +1,42 @@
 # Starfolio Portfolio
 
-A clean, minimalist developer portfolio template adapted from [webrating/starfolio](https://github.com/webrating/starfolio).
+A clean, minimalist developer portfolio built with Astro and React, adapted from [webrating/starfolio](https://github.com/webrating/starfolio).
 
 ## Features
 
-- **Minimalist & Fast**: Built with Astro and React for an incredibly lightweight footprint.
-- **Dynamic Data**: All portfolio information (experience, projects, skills) is driven by a single `resume.tsx` file.
-- **Printable/Exportable**: Includes an integrated resume PDF generation pipeline.
-- **Docker/Coolify Ready**: Runs on `@astrojs/node` standalone, making it trivial to deploy in modern containerized environments.
+- **Minimalist & Fast**: Built with Astro and React for a lightweight SSR/static footprint.
+- **Single-Source Profile Data**: Site data (`src/data/profile-generated.json`, `src/data/projects-generated.json`) and the public 1-page resume PDF (`public/Thomas_Tsangou_Resume.pdf`, without phone number) are synced from the canonical private `profile.json` via `scripts/sync-profile.mjs`.
+- **Standalone CI/Coolify Builds**: Generated public artifacts are committed in git; `prebuild` syncs automatically when a local `profile.json` is present and falls back cleanly to the committed public files during remote container builds.
+- **Docker/Coolify Ready**: Runs on `@astrojs/node` standalone (`pnpm start`).
 
-## Setup, Deployment, & Ingestion
+## Updating Portfolio & Resume Data
 
-### Ingestion Pipeline for RAG Engine
-- Ingestion for Starfolio will be orchestrated via Apache Airflow.
-- Pipeline tasks include data extraction, preprocessing, embedding generation, and database upload.
-- Logs and metrics will track pipeline execution for debugging and observability.
+Edit the canonical `config/profile.json` in the private `career-ops` repository, then run:
 
+```bash
+# From career-ops (updates cv.md, application resume HTML/PDF, starfolio data, and public PDF):
+npm run profile:sync:all
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/M4G1C14N5/starfolio.git
-   cd starfolio
-   ```
+# Or directly from starfolio (pulls public subset + regenerates public PDF):
+pnpm run sync:profile:strict
+```
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+Set `CAREER_OPS_PROFILE=/path/to/profile.json` (or pass `--profile <path>`) if `career-ops` is not checked out as a sibling directory.
 
-3. **Run locally:**
-   ```bash
-   npm run dev
-   ```
+## Local Development
 
-4. **Update your data:**
-   Edit `src/data/resume.tsx` to add your own experience, skills, and projects.
+```bash
+pnpm install
+pnpm dev
+```
 
-5. **Deploy (Docker/Coolify):**
-   The repository is configured for Docker deployments. In Coolify, select Nixpacks or Dockerfile builder, and set the start command to:
-   ```bash
-   npm run start
-   ```
+## Deployment (Docker / Coolify)
+
+```bash
+pnpm build
+pnpm start
+```
 
 ## Credits
-This portfolio template is based on [Starfolio by webrating](https://github.com/webrating/starfolio).
+
+This portfolio template is adapted from [Starfolio by webrating](https://github.com/webrating/starfolio).
